@@ -78,7 +78,7 @@ Both cards refresh daily from GitHub. Streaks count consecutive contribution dat
 
 ## Away from the keyboard
 
-I drink black coffee every day and watch Real Madrid whenever I can. I also read philosophy, especially Albert Camus, Friedrich Nietzsche, and Swami Vivekananda.
+I drink black coffee every day and watch Real Madrid whenever I can.
 
 > The fastest way for me to understand something is to build it.
 
