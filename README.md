@@ -1,4 +1,4 @@
-<img src="assets/coding-desk.webp" width="100%" alt="Ayush CV coding in VS Code with black coffee and philosophy books on the desk. A white Real Madrid Benzema number 9 shirt hangs on the wall.">
+<img src="assets/coding-desk.webp" width="100%" alt="Illustration of Ayush CV coding at sunset, with a sleeping black kitten, a glass of black coffee, and a Real Madrid Benzema number 9 jersey on the wall.">
 
 <h1 align="center">Hi, I’m Ayush.</h1>
 
@@ -78,7 +78,7 @@ Both cards refresh daily from GitHub. Streaks count consecutive contribution dat
 
 ## Away from the keyboard
 
-I drink black coffee every day and watch Real Madrid whenever I can.
+I love football, and Real Madrid match days get first dibs on my calendar. My coffee’s always black, and I’ll happily pause whatever I’m doing to say hello to a cat.
 
 > The fastest way for me to understand something is to build it.
 
